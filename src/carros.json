@@ -1,0 +1,3 @@
+[{"id": 1, "modelo": "Ford Mustang", "marca": "Ford", "ano": 2020, "preco": 175890}, 
+{"id": 2, "modelo": "Chevrolet Camaro", "marca": "Chevrolet", "ano": 2019, "preco": 50350}, 
+{"id": 3, "modelo": "Dodge Charger", "marca": "Dodge", "ano": 2021, "preco": 1000000}]
